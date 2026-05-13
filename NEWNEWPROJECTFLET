@@ -401,5 +401,4 @@ def main(page: ft.Page):
         )
     )
 
-# EJECUTAR
 ft.app(target=main)
